@@ -1,1 +1,0 @@
-console.log("Ambiente configurado e pronto para estudos!");
